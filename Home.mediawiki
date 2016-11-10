@@ -6,3 +6,12 @@ Fields can be of the following types:
 
 String, Memo, Integer, Float, Logical, Date, DateTime, Modtime, Table.
 
+Classes:
+
+* [[TAlias|Ref-TAlias]]
+* TDataBase
+* TDisplayFieldList
+* TField
+* TIndex
+* TRecordList
+* Table
