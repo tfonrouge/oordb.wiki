@@ -9,9 +9,9 @@ String, Memo, Integer, Float, Logical, Date, DateTime, Modtime, Table.
 Classes:
 
 * [[TAlias|TAlias Class]]
-* TDataBase
-* TDisplayFieldList
+* [[TDatabase|TDatabase Class]]
+* [[TDisplayFieldList|TDisplayFieldList Class]]
 * [[TField|TField Class]]
-* TIndex
-* TRecordList
-* Table
+* [[TIndex|TIndex Class]]
+* [[TRecordList|TRecordList Class]]
+* [[TTable|TTable Class]]
