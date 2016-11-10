@@ -25,6 +25,6 @@ IF index:seek("001")
 ...
 
 // using the index value directly from a field message to seek a customer id
-::Field_CustomerId:keyIndex:seek("001")
+IF ::Field_CustomerId:keyIndex:seek("001")
 ```
 ***
