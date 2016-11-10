@@ -8,7 +8,7 @@ String, Memo, Integer, Float, Logical, Date, DateTime, Modtime, Table.
 
 Classes:
 
-* [[TAlias|TAlias]]
+* [[TAlias|TAlias Class]]
 * TDataBase
 * TDisplayFieldList
 * TField
