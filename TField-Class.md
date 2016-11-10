@@ -18,13 +18,13 @@ DEFINE INDEX "Customer" KEYFIELD "CustomerId"
 
 ...
 
-// obtaining the index value and using it
+// obtaining the index value and using it to seek a customer id
 index := ::Field_CustomerId:keyIndex
 IF index:seek("001")
 
 ...
 
-// using the index value directly from a field message
+// using the index value directly from a field message to seek a customer id
 ::Field_CustomerId:keyIndex:seek("001")
 ```
 ***
